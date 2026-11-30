@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+          content="Student Activity Management Portal for university events and registration">
+    <title>Student Activity Management Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header>
+        <h1>Student Activity Management Portal</h1>
+        <p>Explore, Participate and Grow!</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <ul> 
+            <li><a href="#home">Home</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#register">Register</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content">
+
+        <section id="home">
+            <h2>Welcome Students!</h2>
+            <p>
+                Discover exciting university activities,
+                develop your skills and participate in events.
+            </p>
+        </section>
+
+        <section id="events">
+            <h2>Upcoming Events</h2>
+
+            <div class="event-container">
+
+                <article class="event-card">
+                    <h3>Technical Hackathon</h3>
+                    <p><strong>Date:</strong> 25 November 2026</p>
+                    <p>
+                        Showcase your coding skills and
+                        solve real-world challenges.
+                    </p>
+                    <a href="#register">Register Now</a>
+                </article>
+
+                <article class="event-card">
+                    <h3>Cultural Fest</h3>
+                    <p><strong>Date:</strong> 28 November 2026</p>
+                    <p>
+                        Enjoy music, dance, art and
+                        cultural performances.
+                    </p>
+                    <a href="#register">Register Now</a>
+                </article>
+
+                <article class="event-card">
+                    <h3>Sports Tournament</h3>
+                    <p><strong>Date:</strong> 2 December 2026</p>
+                    <p>
+                        Participate in exciting sports
+                        competitions and team activities.
+                    </p>
+                    <a href="#register">Register Now</a>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="register">
+            <h2>Student Event Registration</h2>
+
+            <form action="/register" method="post">
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name"
+                           name="name" autocomplete="name" required>
+
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email"
+                           name="email" autocomplete="email" required>
+
+                    <label for="student-id">Student ID:</label>
+                    <input type="text" id="student-id"
+                           name="student_id" required>
+
+                    <label for="department">Department:</label>
+                    <select id="department" name="department" required>
+                        <option value="">Select Department</option>
+                        <option value="cse">CSE</option>
+                        <option value="ece">ECE</option>
+                        <option value="mechanical">Mechanical</option>
+                        <option value="civil">Civil</option>
+                    </select>
+
+                    <label for="event">Select Event:</label>
+                    <select id="event" name="event" required>
+                        <option value="">Choose an Event</option>
+                        <option value="hackathon">Technical Hackathon</option>
+                        <option value="cultural">Cultural Fest</option>
+                        <option value="sports">Sports Tournament</option>
+                    </select>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Participation Type</legend>
+
+                    <div class="choice">
+                        <input type="radio" id="individual"
+                               name="participation" value="individual" required>
+                        <label for="individual">Individual</label>
+                    </div>
+
+                    <div class="choice">
+                        <input type="radio" id="team"
+                               name="participation" value="team">
+                        <label for="team">Team</label>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Additional Information</legend>
+
+                    <label for="message">Why do you want to participate?</label>
+                    <textarea id="message" name="message"
+                              rows="4"
+                              placeholder="Enter your message"></textarea>
+
+                    <div class="choice">
+                        <input type="checkbox" id="updates"
+                               name="updates" value="yes">
+                        <label for="updates">
+                            I want to receive event updates
+                        </label>
+                    </div>
+
+                    <div class="choice">
+                        <input type="checkbox" id="agree"
+                               name="agree" value="yes" required>
+                        <label for="agree">
+                            I agree to the event rules and guidelines
+                        </label>
+                    </div>
+                </fieldset>
+
+                <button type="submit">Submit Registration</button>
+
+            </form>
+        </section>
+
+        <aside aria-label="Important announcements">
+            <h2>Important Announcements</h2>
+            <p>Register early to secure your participation.</p>
+            <p>Contact the student coordinator for more details.</p>
+        </aside>
+
+    </main>
+
+    <footer id="contact">
+        <h2>Contact Us</h2>
+        <p>Email:
+            <a href="mailto:activities@university.edu">
+                activities@university.edu
+            </a>
+        </p>
+        <p>&copy; 2026 Student Activity Management Portal</p>
+    </footer>
+
+</body>
+</html>
